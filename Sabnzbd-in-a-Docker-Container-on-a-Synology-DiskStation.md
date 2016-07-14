@@ -28,7 +28,7 @@ This wiki will detail the installation and setup of a sabnzbd+ Docker container 
 1. Launch image and wait for the container to complete the initial start up (~1 minute), or go into the details of the sabnzbd Docker container and check the "Log" tab to determine when the instance of sabnzbd is running.
 
 ## Configuring sabnzbd settings
-Using a browser, connect to the sabnzbd container with the assigned Local Port and follow the standard configuration of sabnzbd v1.0+. After completing the sabnzbd wizard, finish the configuration.
+Using a browser, connect to the sabnzbd container with the assigned Local Port (`http://DiskStation:8080/sabnzbd`) and follow the standard configuration of sabnzbd v1.0+. After completing the sabnzbd wizard, finish the configuration.
 
 1. Navigate to "Folders" and perform the following changes:
     1. select a "Temporary Download Folder", this should ideally be located in the mounted "Download" volume
