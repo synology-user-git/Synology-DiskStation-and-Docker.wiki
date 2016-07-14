@@ -30,6 +30,7 @@ This wiki will detail the installation and setup of a Sonarr Docker container on
 
 ## Configuring Sonarr Settings
 Using a browser, connect to the Sonarr container (`http://DiskStation:8989`) with the assigned Local Port and go into settings to assign an Indexer and Download Client.
+
 1. "Media Management" tab allows for the renaming of downloaded episodes and specifying the "Season Folder Format" which defaults to no leading "0" in the season folder names
 1. add indexers so that Sonarr can look for monitored series
 1. add at least one download client
