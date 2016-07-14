@@ -33,7 +33,7 @@ Using a browser, connect to the Sonarr container (`http://DiskStation:8989`) wit
 1. "Media Management" tab allows for the renaming of downloaded episodes and specifying the "Season Folder Format" which defaults to no leading "0" in the season folder names
 1. add indexers so that Sonarr can look for monitored series
 1. add at least one download client
-    1. I prefer [sabnzbd](http://git), click to add
+    1. I prefer [sabnzbd](https://github.com/synology-user-git/wiki-test/wiki/Sabnzbd-in-a-Docker-Container-on-a-Synology-DiskStation), click to add
          1. name the indexer
          1. use the DiskStation IP for host
          1. use the sabnzbd Local Port from the sabnzbd Docker container
