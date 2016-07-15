@@ -45,3 +45,6 @@ Using a browser, connect to the Sonarr container (`http://DiskStation:8989`) wit
     1. enable completed download handling
     1. toggle failed download handing to "Yes" for both redownload and remove
 1. add a Series and let the sabnzbd and Sonarr docker containers start the show library
+
+##Troubleshooting
+An issue I encountered was permissions within the Sonarr container. No matter the UID/GID used allowed for the import into a mounted volume in the Synology DiskStation. In test configurations, complete download handling worked as expected, but when using with my show library, imports failed. I discovered the directory containing TV shows was owned by another user. For this setup, changing the directory owner to the Docker container UID resolved the import error. 
